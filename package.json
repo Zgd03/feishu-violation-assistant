@@ -1,0 +1,20 @@
+{
+  "name": "feishu-violation-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/main.js",
+    "discover": "node src/main.js discover",
+    "migrate": "node src/main.js migrate",
+    "check": "node src/main.js check",
+    "jobs": "node src/main.js jobs",
+    "retry": "node src/main.js retry",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "1.77.0",
+    "mysql2": "3.24.6"
+  }
+}

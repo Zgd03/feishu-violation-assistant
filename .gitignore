@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.data/
+id-mapping.json
+npm-debug.log*
